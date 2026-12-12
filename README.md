@@ -141,7 +141,13 @@ See the [firmware quick start][firmware] for setup and diagnostics.
 
 ### 3. Run the app
 
-With **Python 3.13** installed, run these PowerShell commands from `perpetual_code`:
+The quickest way on Windows: download **Perpetual-Windows.zip** from the
+**[latest release][app-release]**, extract the whole `Perpetual` folder and run `Perpetual.exe`.
+Keep the exe next to its `_internal` folder. No Python is needed; the build is unsigned, so
+SmartScreen may warn the first time (**More info → Run anyway**).
+
+To run it from source instead, with **Python 3.13** installed, run these PowerShell commands from
+`perpetual_code`:
 
 ```powershell
 python -m venv .venv
@@ -193,6 +199,7 @@ is appreciated at the same address; it is voluntary, not a license condition.
 [firmware]: https://github.com/rotellini9809/perpetual_code#quick-start
 [hardware]: https://github.com/rotellini9809/perpetual_pcb/tree/main
 [app-guide]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/APP_GUIDE.md
+[app-release]: https://github.com/rotellini9809/perpetual_code/releases/latest
 [airbrakes]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/technical/AIRBRAKES.md
 [docs]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/README.md
 [tests]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/testing/README.md
