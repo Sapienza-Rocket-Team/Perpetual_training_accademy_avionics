@@ -61,8 +61,9 @@ speed and timing conditions to drive the assigned outputs. Flash recording runs 
 core. Real sensors, hardware-in-the-loop data and onboard simulation share the navigation and
 recovery logic.
 
-**Airbrakes:** the project includes configuration and a continuous servo-control interface.
-The flight-specific control law is supplied by the developer; see the [airbrake guide][airbrakes].
+**Control surfaces:** the project includes configuration and a continuous servo-control interface
+for airbrakes, flaps, canards or fins. The flight-specific control law is supplied by the
+developer; see the [control surfaces guide][control-surfaces].
 
 ## Desktop app
 
@@ -200,7 +201,7 @@ is appreciated at the same address; it is voluntary, not a license condition.
 [hardware]: https://github.com/rotellini9809/perpetual_pcb/tree/main
 [app-guide]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/APP_GUIDE.md
 [app-release]: https://github.com/rotellini9809/perpetual_code/releases/latest
-[airbrakes]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/technical/AIRBRAKES.md
+[control-surfaces]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/technical/CONTROL_SURFACES.md
 [docs]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/README.md
 [tests]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/testing/README.md
 [validation]: https://github.com/rotellini9809/perpetual_code/blob/main/docs/testing/VALIDATION.md
